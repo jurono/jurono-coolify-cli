@@ -1,0 +1,36 @@
+{
+  "name": "@jurono/coolify-cli",
+  "version": "0.1.0",
+  "description": "Reusable Coolify CLI for Jurono projects",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": {
+    "jurono-coolify": "bin/jurono-coolify.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^14.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}
